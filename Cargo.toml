@@ -1,0 +1,10 @@
+[package]
+name = "icm42688p-rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[dev-dependencies]
+embedded-hal = "1.0"
+linux-embedded-hal = "0.4"
